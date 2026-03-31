@@ -1,0 +1,16 @@
+=== RINGKASAN STATISTIK NUMPY ===
+Rata-rata       : 74.47
+Median          : 73.0
+Standar Deviasi : 11.30
+Nilai Terendah  : 57
+Nilai Tertinggi : 92
+
+=== RINGKASAN DATAFRAME ===
+Jumlah Baris Data  : 7
+Jumlah Lulus       : 5
+Jumlah Tidak Lulus : 2
+
+=== RINGKASAN DARI OOP GRADEBOOK ===
+Total Data Mahasiswa: 7
+Rata-rata Nilai: 76.71
+Persentase Lulus: 71.43%
